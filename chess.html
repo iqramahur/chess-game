@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iqMS CHESS</title>
+<style>
+  body {
+    background: radial-gradient(circle, #ffeae0, #c0bbb4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+  }
+  .container { text-align: center; }
+  #board {
+    display: grid;
+    grid-template-columns: repeat(8, 70px);
+    grid-template-rows: repeat(8, 70px);
+    border: 6px solid #333;
+    margin-bottom: 10px;
+  }
+  .square {
+    width: 70px; height: 70px;
+    display: flex; justify-content: center; align-items: center;
+    font-size: 40px; cursor: pointer;
+  }
+  .light { background: #eeece9; }
+  .dark { background: #948b84; }
+  .selected { outline: 4px solid red; }
+  button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #0e0f11;
+    color: rgba(247, 240, 240, 0.897);
+    font-size: 16px;
+    cursor: pointer;
+  }
+  button:hover { background: #125a9c; }
+  h2 { margin-bottom: 10px; }
+  #timer {
+    font-size: 18px;
+    margin: 10px 0;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <h2>♜ Real Chess + Timer</h2>
+    <div id="timer">White: 05:00 | Black: 05:00</div>
+    <div id="board"></div>
+    <button onclick="resetGame()">New Game</button>
+    <p id="status"></p>
+  </div>
+
+  <script src="chess.js"></script>
+</body>
+</html>
